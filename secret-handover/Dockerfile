@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.4
-FROM alpine:3.20
+FROM alpine:3.25
 
 RUN apk add --no-cache curl
 

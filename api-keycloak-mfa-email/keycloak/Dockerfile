@@ -6,7 +6,7 @@
 # SPI source: https://github.com/mesutpiskin/keycloak-2fa-email-authenticator
 # License   : Apache-2.0
 # Provider  : email-authenticator (used in browser-mfa flow in realm-export.json)
-FROM quay.io/keycloak/keycloak:26.6.2 AS builder
+FROM quay.io/keycloak/keycloak:26.8.2-4 AS builder
 
 ARG SPI_VERSION=v26.4.2
 ARG KC_VERSION=KC26.6.2
@@ -17,7 +17,7 @@ ADD --chmod=644 \
 RUN /opt/keycloak/bin/kc.sh build
 
 # ── Runtime stage ─────────────────────────────────────────────────────────────
-FROM quay.io/keycloak/keycloak:26.6.2
+FROM quay.io/keycloak/keycloak:26.8.2-4
 
 COPY --from=builder /opt/keycloak/ /opt/keycloak/
 
