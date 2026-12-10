@@ -1,0 +1,21 @@
+# Normalize text line endings to LF in the repository
+* text=auto eol=lf
+
+# Shell scripts must keep LF so they run inside Linux containers
+*.sh text eol=lf
+
+# Binary assets: prevent diff/merge corruption
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.jar binary
+*.zip binary
+*.gz binary
+
+# Keep the repo-level meta files out of `git archive` downloads
+.github/ export-ignore
+.gitattributes export-ignore
+.gitignore export-ignore

@@ -1,0 +1,46 @@
+version: 2
+updates:
+  # Docker: Dockerfiles and compose images live in several sub-project folders.
+  - package-ecosystem: "docker"
+    directories:
+      - "/"
+      - "/*"
+      - "/*/*"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 1
+    labels:
+      - "dependencies"
+      - "automated"
+    groups:
+      minor-and-patch:
+        applies-to: version-updates
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
+      major:
+        applies-to: version-updates
+        patterns:
+          - "*"
+        update-types:
+          - "major"
+      security:
+        applies-to: security-updates
+        patterns:
+          - "*"
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 1
+    labels:
+      - "dependencies"
+      - "automated"
+      - "ci"
+    groups:
+      actions:
+        patterns:
+          - "*"
