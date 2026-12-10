@@ -10,7 +10,7 @@ RUN go mod tidy && go mod download
 RUN CGO_ENABLED=0 GOOS=linux go build -trimpath -o /bank-api ./cmd/server
 
 # ── Runtime stage ─────────────────────────────────────────────────────────────
-FROM alpine:3.20
+FROM alpine:3.25
 
 RUN apk --no-cache add ca-certificates && \
     addgroup -g 1000 appuser && \

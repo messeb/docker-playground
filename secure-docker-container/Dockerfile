@@ -3,7 +3,7 @@
 ###
 
 # Build the application using a Gradle image with Java 25
-FROM gradle:9.4.1-jdk25 AS build
+FROM gradle:9.9.3-jdk25 AS build
 
 # Set the working directory in the container
 WORKDIR /app
