@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or idea
+    url: https://github.com/messeb/docker-playground/discussions
+    about: Ask questions or propose new examples in Discussions
+  - name: Security vulnerability
+    url: https://github.com/messeb/docker-playground/security/advisories/new
+    about: Report security problems privately

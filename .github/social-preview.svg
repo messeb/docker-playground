@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f33"/>
+      <stop offset="1" stop-color="#0e3a5c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+
+  <!-- Content stays inside an 80px top and bottom margin (y 80 to 560).
+       The 🐳 icon sits in the top-left (y 80 to 230) and is composited onto the PNG
+       as a colour bitmap, because rsvg renders emoji text as a black silhouette. -->
+
+  <text x="120" y="340" font-family="Helvetica, Arial, sans-serif" font-size="92" font-weight="700" fill="#ffffff">Docker Playground</text>
+  <text x="120" y="400" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#9fd3ff">Hands-on, runnable Docker examples for real-world patterns</text>
+
+  <g font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="600">
+    <rect x="120" y="436" width="190" height="50" rx="25" fill="#1d4f78"/>
+    <text x="215" y="469" text-anchor="middle" fill="#ffffff">Proxy</text>
+    <rect x="326" y="436" width="250" height="50" rx="25" fill="#1d4f78"/>
+    <text x="451" y="469" text-anchor="middle" fill="#ffffff">Resilience</text>
+    <rect x="592" y="436" width="150" height="50" rx="25" fill="#1d4f78"/>
+    <text x="667" y="469" text-anchor="middle" fill="#ffffff">Data</text>
+    <rect x="758" y="436" width="180" height="50" rx="25" fill="#1d4f78"/>
+    <text x="848" y="469" text-anchor="middle" fill="#ffffff">Security</text>
+    <rect x="954" y="436" width="206" height="50" rx="25" fill="#1d4f78"/>
+    <text x="1057" y="469" text-anchor="middle" fill="#ffffff">Messaging</text>
+  </g>
+  <text x="120" y="530" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#6fa8d6">Observability · Kubernetes · Dapr</text>
+</svg>

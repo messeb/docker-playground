@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest a new example or an improvement to an existing one
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or pattern
+      description: Which real-world pattern or problem should be demonstrated?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed example or change
+      description: Which services, images, or steps would show it? Keep it small.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered

@@ -1,0 +1,51 @@
+name: Bug report
+description: Something in an example does not work as documented
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Project folder
+      description: The example affected, e.g. traefik-circuit-breaker
+      placeholder: traefik-circuit-breaker
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. cd <project>
+        2. make demo
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      value: |
+        - OS:
+        - Docker / Docker Desktop version:
+        - `docker compose version`:
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: Output of `docker compose logs <service>`. Remove any secrets first.
+      render: shell
